@@ -22621,7 +22621,13 @@
       "beta": false,
       "released": "2026-12-01T21:15:49.694Z",
       "expire": "2026-12-01T21:15:49.694Z"
+    },
+    {
+      "version": "2.3000.1056795695-alpha",
+      "beta": false,
+      "released": "2026-12-01T22:40:56.184Z",
+      "expire": "2026-12-01T22:40:56.184Z"
     }
   ],
-  "currentAlpha": "2.3000.1056776232-alpha"
+  "currentAlpha": "2.3000.1056795695-alpha"
 }

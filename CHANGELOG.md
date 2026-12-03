@@ -1,3 +1,9 @@
+## [1.4.3837](https://github.com/Marlonzao/wa-version/compare/v1.4.3836...v1.4.3837) (2026-12-03)
+
+### Bug Fixes
+
+- Added new version: 2.3000.1057237303-alpha ([4534fc7](https://github.com/Marlonzao/wa-version/commit/4534fc79f0ebbb87029eb431856d397e004db4fd))
+
 ## [1.4.3836](https://github.com/Marlonzao/wa-version/compare/v1.4.3835...v1.4.3836) (2026-12-03)
 
 ### Bug Fixes
